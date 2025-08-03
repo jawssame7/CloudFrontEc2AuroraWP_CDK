@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import * as cdk from 'aws-cdk-lib';
 import { CloudFrontEc2AuroraWpCdkStack } from '../lib/cloud_front_ec2_aurora_wp_cdk-stack';
+import { config } from '../lib/config/environment';
 
 const app = new cdk.App();
 new CloudFrontEc2AuroraWpCdkStack(app, 'CloudFrontEc2AuroraWpCdkStack', {
@@ -10,7 +11,7 @@ new CloudFrontEc2AuroraWpCdkStack(app, 'CloudFrontEc2AuroraWpCdkStack', {
 
   /* Uncomment the next line to specialize this stack for the AWS Account
    * and Region that are implied by the current CLI configuration. */
-  // env: { account: process.env.CDK_DEFAULT_ACCOUNT, region: process.env.CDK_DEFAULT_REGION },
+  env: { account: process.env.CDK_DEFAULT_ACCOUNT, region: config.awsRegion },
 
   /* Uncomment the next line if you know exactly what Account and Region you
    * want to deploy the stack to. */

@@ -1,0 +1,39 @@
+{
+  "availability-zones:account=703671935472:region=ap-northeast-1": [
+    "ap-northeast-1a",
+    "ap-northeast-1c",
+    "ap-northeast-1d"
+  ],
+  "vpc-provider:account=703671935472:filter.isDefault=true:region=ap-northeast-1:returnAsymmetricSubnets=true": {
+    "vpcId": "vpc-0c273f1fbd09b5921",
+    "vpcCidrBlock": "172.31.0.0/16",
+    "ownerAccountId": "703671935472",
+    "availabilityZones": [],
+    "subnetGroups": [
+      {
+        "name": "Public",
+        "type": "Public",
+        "subnets": [
+          {
+            "subnetId": "subnet-07c0bfae9fa70cd3a",
+            "cidr": "172.31.32.0/20",
+            "availabilityZone": "ap-northeast-1a",
+            "routeTableId": "rtb-03ea404f003e14856"
+          },
+          {
+            "subnetId": "subnet-04239823eb66ee0ef",
+            "cidr": "172.31.0.0/20",
+            "availabilityZone": "ap-northeast-1c",
+            "routeTableId": "rtb-03ea404f003e14856"
+          },
+          {
+            "subnetId": "subnet-0f1e6d165a6e388b6",
+            "cidr": "172.31.16.0/20",
+            "availabilityZone": "ap-northeast-1d",
+            "routeTableId": "rtb-03ea404f003e14856"
+          }
+        ]
+      }
+    ]
+  }
+}
